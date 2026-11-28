@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-11-28T12:54:10.988Z",
+  "tomadaEn": "2026-11-28T20:52:54.681Z",
   "leagueId": "018592924",
   "jugadores": {
     "184": {
@@ -39,7 +39,7 @@
     },
     "927": {
       "teamId": "40636623",
-      "clause": 52569345,
+      "clause": 58569345,
       "marketValue": 52569345,
       "name": "Berenguer",
       "lockedUntil": "2026-11-19T12:55:06+01:00"
@@ -298,7 +298,7 @@
     },
     "3083": {
       "teamId": "40636623",
-      "clause": 93734720,
+      "clause": 101734720,
       "marketValue": 87971626,
       "name": "Nico Williams",
       "lockedUntil": "2026-11-17T12:55:27+01:00"
@@ -312,14 +312,14 @@
     },
     "3088": {
       "teamId": "40640228",
-      "clause": 93786904,
+      "clause": 95786904,
       "marketValue": 85516500,
       "name": "Julián Alvarez",
       "lockedUntil": "2026-11-17T12:55:27+01:00"
     },
     "3090": {
       "teamId": "40631220",
-      "clause": 97339776,
+      "clause": 98739776,
       "marketValue": 92336475,
       "name": "Isco",
       "lockedUntil": "2026-11-08T12:55:31+01:00"
@@ -437,12 +437,60 @@
     "40640228": "Yaguettou"
   },
   "costes": {
-    "40631220": 31454423,
-    "40636623": 25604208,
+    "40631220": 32154423,
+    "40636623": 32604208,
     "40639639": 10000000,
-    "40640228": 66402702
+    "40640228": 67402702
   },
   "historial": [
+    {
+      "playerId": "927",
+      "playerName": "Berenguer",
+      "teamId": "40636623",
+      "clauseAnterior": 52569345,
+      "clauseActual": 58569345,
+      "subida": 6000000,
+      "coste": 3000000,
+      "desde": "2026-11-28T12:54:10.988Z",
+      "hasta": "2026-11-28T20:52:54.681Z",
+      "fecha": "2026-11-28T20:52:54.681Z"
+    },
+    {
+      "playerId": "3083",
+      "playerName": "Nico Williams",
+      "teamId": "40636623",
+      "clauseAnterior": 93734720,
+      "clauseActual": 101734720,
+      "subida": 8000000,
+      "coste": 4000000,
+      "desde": "2026-11-28T12:54:10.988Z",
+      "hasta": "2026-11-28T20:52:54.681Z",
+      "fecha": "2026-11-28T20:52:54.681Z"
+    },
+    {
+      "playerId": "3088",
+      "playerName": "Julián Alvarez",
+      "teamId": "40640228",
+      "clauseAnterior": 93786904,
+      "clauseActual": 95786904,
+      "subida": 2000000,
+      "coste": 1000000,
+      "desde": "2026-11-28T12:54:10.988Z",
+      "hasta": "2026-11-28T20:52:54.681Z",
+      "fecha": "2026-11-28T20:52:54.681Z"
+    },
+    {
+      "playerId": "3090",
+      "playerName": "Isco",
+      "teamId": "40631220",
+      "clauseAnterior": 97339776,
+      "clauseActual": 98739776,
+      "subida": 1400000,
+      "coste": 700000,
+      "desde": "2026-11-28T12:54:10.988Z",
+      "hasta": "2026-11-28T20:52:54.681Z",
+      "fecha": "2026-11-28T20:52:54.681Z"
+    },
     {
       "playerId": "3088",
       "playerName": "Julián Alvarez",
