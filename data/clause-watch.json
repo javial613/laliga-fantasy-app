@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-01T01:50:45.294Z",
+  "tomadaEn": "2026-12-01T19:07:05.500Z",
   "leagueId": "018592924",
   "jugadores": {
     "184": {
@@ -79,13 +79,6 @@
       "name": "Pol Lozano",
       "lockedUntil": "2026-11-26T12:55:21+01:00"
     },
-    "2314": {
-      "teamId": "40639639",
-      "clause": 10000000,
-      "marketValue": 5759044,
-      "name": "Vivian",
-      "lockedUntil": "2026-11-20T12:55:22+01:00"
-    },
     "2318": {
       "teamId": "40636623",
       "clause": 20500006,
@@ -121,13 +114,6 @@
       "name": "Rubén S.",
       "lockedUntil": "2026-12-03T20:59:45+01:00"
     },
-    "2533": {
-      "teamId": "40639639",
-      "clause": 5500000,
-      "marketValue": 3061377,
-      "name": "Á. Carreras",
-      "lockedUntil": "2026-12-04T12:55:32+01:00"
-    },
     "2540": {
       "teamId": "40636623",
       "clause": 1000000,
@@ -135,19 +121,19 @@
       "name": "C. Rivero",
       "lockedUntil": "2026-11-27T12:55:20+01:00"
     },
-    "2549": {
-      "teamId": "40639639",
-      "clause": 39483361,
-      "marketValue": 28340260,
-      "name": "Navarro",
-      "lockedUntil": "2026-11-04T13:50:40+01:00"
-    },
     "2552": {
       "teamId": "40631220",
       "clause": 10090219,
       "marketValue": 8891793,
       "name": "Jonny Otto",
       "lockedUntil": "2026-12-06T12:55:04+01:00"
+    },
+    "2565": {
+      "teamId": "40640228",
+      "clause": 10657000,
+      "marketValue": 6151521,
+      "name": "A. Fortuño",
+      "lockedUntil": "2026-12-15T12:55:07+01:00"
     },
     "2588": {
       "teamId": "40631220",
@@ -184,13 +170,6 @@
       "name": "Jon Martin",
       "lockedUntil": "2026-12-03T14:08:59+01:00"
     },
-    "2678": {
-      "teamId": "40639639",
-      "clause": 1000000,
-      "marketValue": 704739,
-      "name": "J. Vertrouwd",
-      "lockedUntil": "2026-12-03T14:15:27+01:00"
-    },
     "2703": {
       "teamId": "40640228",
       "clause": 6251000,
@@ -204,13 +183,6 @@
       "marketValue": 815304,
       "name": "Oluwaseyi",
       "lockedUntil": "2026-12-11T12:55:22+01:00"
-    },
-    "2834": {
-      "teamId": "40639639",
-      "clause": 3200000,
-      "marketValue": 695297,
-      "name": "Beitia",
-      "lockedUntil": "2026-12-04T12:55:32+01:00"
     },
     "2933": {
       "teamId": "40639639",
@@ -226,13 +198,6 @@
       "name": "G. Villar",
       "lockedUntil": "2026-12-11T12:55:22+01:00"
     },
-    "2958": {
-      "teamId": "40639639",
-      "clause": 4084346,
-      "marketValue": 1522404,
-      "name": "Morcillo",
-      "lockedUntil": "2026-11-19T14:08:50+01:00"
-    },
     "2977": {
       "teamId": "40639639",
       "clause": 5000000,
@@ -246,13 +211,6 @@
       "marketValue": 750246,
       "name": "D. Villares",
       "lockedUntil": "2026-11-27T12:55:20+01:00"
-    },
-    "2995": {
-      "teamId": "40639639",
-      "clause": 66059138,
-      "marketValue": 51701684,
-      "name": "Mario Soriano",
-      "lockedUntil": "2026-12-03T14:11:05+01:00"
     },
     "3026": {
       "teamId": "40636623",
@@ -296,13 +254,6 @@
       "name": "Larrubia",
       "lockedUntil": "2026-11-11T12:55:06+01:00"
     },
-    "3074": {
-      "teamId": "40639639",
-      "clause": 25788461,
-      "marketValue": 22401551,
-      "name": "Germán V.",
-      "lockedUntil": "2026-12-03T14:12:13+01:00"
-    },
     "3075": {
       "teamId": "40636623",
       "clause": 22100000,
@@ -326,7 +277,7 @@
     },
     "3088": {
       "teamId": "40640228",
-      "clause": 102786904,
+      "clause": 104786904,
       "marketValue": 90696720,
       "name": "Julián Alvarez",
       "lockedUntil": "2026-11-17T12:55:27+01:00"
@@ -365,13 +316,6 @@
       "marketValue": 17024923,
       "name": "Leo Román",
       "lockedUntil": "2026-12-03T14:18:44+01:00"
-    },
-    "3128": {
-      "teamId": "40631220",
-      "clause": 11500000,
-      "marketValue": 9968375,
-      "name": "Guido Rodríguez",
-      "lockedUntil": "2026-12-13T12:55:10+01:00"
     },
     "3130": {
       "teamId": "40636623",
@@ -454,9 +398,21 @@
     "40631220": 32154423,
     "40636623": 32604208,
     "40639639": 10000000,
-    "40640228": 69902702
+    "40640228": 70902702
   },
   "historial": [
+    {
+      "playerId": "3088",
+      "playerName": "Julián Alvarez",
+      "teamId": "40640228",
+      "clauseAnterior": 102786904,
+      "clauseActual": 104786904,
+      "subida": 2000000,
+      "coste": 1000000,
+      "desde": "2026-12-01T01:50:45.294Z",
+      "hasta": "2026-12-01T19:07:05.500Z",
+      "fecha": "2026-12-01T19:07:05.500Z"
+    },
     {
       "playerId": "3088",
       "playerName": "Julián Alvarez",
