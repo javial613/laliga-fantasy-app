@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-06T10:15:49.049Z",
+  "tomadaEn": "2026-12-06T19:14:30.854Z",
   "leagueId": "018592924",
   "jugadores": {
     "184": {
@@ -43,6 +43,13 @@
       "marketValue": 2609404,
       "name": "Pedrosa",
       "lockedUntil": "2026-12-14T13:48:31+01:00"
+    },
+    "1147": {
+      "teamId": "40631220",
+      "clause": 26700000,
+      "marketValue": 24695356,
+      "name": "Juan Iglesias",
+      "lockedUntil": "2026-12-20T12:55:13+01:00"
     },
     "1565": {
       "teamId": "40636623",
@@ -221,17 +228,10 @@
     },
     "3026": {
       "teamId": "40636623",
-      "clause": 2626607,
+      "clause": 3626607,
       "marketValue": 2626607,
       "name": "Pablo Ramón",
       "lockedUntil": "2026-12-06T12:55:04+01:00"
-    },
-    "3036": {
-      "teamId": "40631220",
-      "clause": 17668761,
-      "marketValue": 5734579,
-      "name": "Dani Lorenzo",
-      "lockedUntil": "2026-11-05T14:07:58+01:00"
     },
     "3044": {
       "teamId": "40639639",
@@ -424,11 +424,23 @@
   },
   "costes": {
     "40631220": 33954423,
-    "40636623": 32604740,
+    "40636623": 33104740,
     "40639639": 10000000,
     "40640228": 70903526
   },
   "historial": [
+    {
+      "playerId": "3026",
+      "playerName": "Pablo Ramón",
+      "teamId": "40636623",
+      "clauseAnterior": 2626607,
+      "clauseActual": 3626607,
+      "subida": 1000000,
+      "coste": 500000,
+      "desde": "2026-12-06T10:15:49.049Z",
+      "hasta": "2026-12-06T19:14:30.854Z",
+      "fecha": "2026-12-06T19:14:30.854Z"
+    },
     {
       "playerId": "3091",
       "playerName": "Oyarzabal",
