@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-08T01:52:41.631Z",
+  "tomadaEn": "2026-12-08T13:06:49.248Z",
   "leagueId": "018592924",
   "jugadores": {
     "184": {
@@ -93,6 +93,13 @@
       "name": "Olasagasti",
       "lockedUntil": "2026-12-10T12:55:17+01:00"
     },
+    "2464": {
+      "teamId": "40636623",
+      "clause": 82500000,
+      "marketValue": 78723078,
+      "name": "Pepelu",
+      "lockedUntil": "2026-12-22T12:55:25+01:00"
+    },
     "2469": {
       "teamId": "40636623",
       "clause": 7200000,
@@ -102,7 +109,7 @@
     },
     "2479": {
       "teamId": "40636623",
-      "clause": 52065839,
+      "clause": 58065839,
       "marketValue": 52065839,
       "name": "Kike Salas",
       "lockedUntil": "2026-12-08T13:14:08+01:00"
@@ -155,6 +162,13 @@
       "marketValue": 18509354,
       "name": "Jon Martin",
       "lockedUntil": "2026-12-03T14:08:59+01:00"
+    },
+    "2680": {
+      "teamId": "40631220",
+      "clause": 12500000,
+      "marketValue": 10506222,
+      "name": "A. Castrín",
+      "lockedUntil": "2026-12-22T12:55:25+01:00"
     },
     "2703": {
       "teamId": "40640228",
@@ -226,26 +240,12 @@
       "name": "Peio Canales",
       "lockedUntil": "2026-12-18T12:55:32+01:00"
     },
-    "3026": {
-      "teamId": "40636623",
-      "clause": 3626607,
-      "marketValue": 2531796,
-      "name": "Pablo Ramón",
-      "lockedUntil": "2026-12-06T12:55:04+01:00"
-    },
     "3044": {
       "teamId": "40639639",
       "clause": 3539378,
       "marketValue": 3132402,
       "name": "Dotor",
       "lockedUntil": "2026-12-17T12:55:14+01:00"
-    },
-    "3045": {
-      "teamId": "40636623",
-      "clause": 8433942,
-      "marketValue": 8433942,
-      "name": "Niño",
-      "lockedUntil": "2026-12-12T12:55:26+01:00"
     },
     "3061": {
       "teamId": "40639639",
@@ -424,11 +424,23 @@
   },
   "costes": {
     "40631220": 33954423,
-    "40636623": 33104740,
+    "40636623": 36104740,
     "40639639": 10000000,
     "40640228": 70903526
   },
   "historial": [
+    {
+      "playerId": "2479",
+      "playerName": "Kike Salas",
+      "teamId": "40636623",
+      "clauseAnterior": 52065839,
+      "clauseActual": 58065839,
+      "subida": 6000000,
+      "coste": 3000000,
+      "desde": "2026-12-08T01:52:41.631Z",
+      "hasta": "2026-12-08T13:06:49.248Z",
+      "fecha": "2026-12-08T13:06:49.248Z"
+    },
     {
       "playerId": "3026",
       "playerName": "Pablo Ramón",
