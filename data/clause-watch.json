@@ -1,14 +1,7 @@
 {
-  "tomadaEn": "2026-12-12T03:16:53.687Z",
+  "tomadaEn": "2026-12-12T19:30:55.178Z",
   "leagueId": "018592924",
   "jugadores": {
-    "184": {
-      "teamId": "40640228",
-      "clause": 23367289,
-      "marketValue": 18799231,
-      "name": "David Soria",
-      "lockedUntil": "2026-12-24T20:59:09+01:00"
-    },
     "652": {
       "teamId": "40631220",
       "clause": 24434212,
@@ -128,19 +121,19 @@
       "name": "Huijsen",
       "lockedUntil": "2026-12-21T12:55:31+01:00"
     },
-    "2540": {
-      "teamId": "40640228",
-      "clause": 1000000,
-      "marketValue": 697604,
-      "name": "C. Rivero",
-      "lockedUntil": "2026-12-24T20:59:06+01:00"
-    },
     "2552": {
       "teamId": "40631220",
       "clause": 10090219,
       "marketValue": 8364529,
       "name": "Jonny Otto",
       "lockedUntil": "2026-12-06T12:55:04+01:00"
+    },
+    "2562": {
+      "teamId": "40631220",
+      "clause": 38400000,
+      "marketValue": 37496771,
+      "name": "Marc Pubill",
+      "lockedUntil": "2026-12-26T12:55:08+01:00"
     },
     "2565": {
       "teamId": "40640228",
@@ -205,13 +198,6 @@
       "name": "Oluwaseyi",
       "lockedUntil": "2026-12-11T12:55:22+01:00"
     },
-    "2837": {
-      "teamId": "40640228",
-      "clause": 1000000,
-      "marketValue": 715429,
-      "name": "Javi Navarro",
-      "lockedUntil": "2026-12-24T12:55:06+01:00"
-    },
     "2933": {
       "teamId": "40639639",
       "clause": 5800000,
@@ -261,13 +247,6 @@
       "name": "Dotor",
       "lockedUntil": "2026-12-17T12:55:14+01:00"
     },
-    "3061": {
-      "teamId": "40640228",
-      "clause": 1000000,
-      "marketValue": 693728,
-      "name": "Andrés",
-      "lockedUntil": "2026-12-24T20:59:07+01:00"
-    },
     "3068": {
       "teamId": "40636623",
       "clause": 32666922,
@@ -312,7 +291,7 @@
     },
     "3103": {
       "teamId": "40640228",
-      "clause": 227870500,
+      "clause": 230870500,
       "marketValue": 181829313,
       "name": "Mbappé",
       "lockedUntil": "2026-12-08T12:55:17+01:00"
@@ -351,6 +330,13 @@
       "marketValue": 716961,
       "name": "Pedro Felipe",
       "lockedUntil": "2026-12-24T12:55:06+01:00"
+    },
+    "3155": {
+      "teamId": "40640228",
+      "clause": 115350000,
+      "marketValue": 114907093,
+      "name": "Grimaldo",
+      "lockedUntil": "2026-12-26T12:55:08+01:00"
     },
     "3156": {
       "teamId": "40639639",
@@ -447,9 +433,21 @@
     "40631220": 35154423,
     "40636623": 36104740,
     "40639639": 10000000,
-    "40640228": 72403530
+    "40640228": 73903530
   },
   "historial": [
+    {
+      "playerId": "3103",
+      "playerName": "Mbappé",
+      "teamId": "40640228",
+      "clauseAnterior": 227870500,
+      "clauseActual": 230870500,
+      "subida": 3000000,
+      "coste": 1500000,
+      "desde": "2026-12-12T03:16:53.687Z",
+      "hasta": "2026-12-12T19:30:55.178Z",
+      "fecha": "2026-12-12T19:30:55.178Z"
+    },
     {
       "playerId": "2445",
       "playerName": "Olasagasti",
