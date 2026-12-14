@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-14T00:47:11.637Z",
+  "tomadaEn": "2026-12-14T15:33:13.758Z",
   "leagueId": "018592924",
   "jugadores": {
     "652": {
@@ -43,6 +43,13 @@
       "marketValue": 28886577,
       "name": "Juan Iglesias",
       "lockedUntil": "2026-12-20T12:55:13+01:00"
+    },
+    "1300": {
+      "teamId": "40636623",
+      "clause": 12000000,
+      "marketValue": 8509019,
+      "name": "Camavinga",
+      "lockedUntil": "2026-12-28T12:55:06+01:00"
     },
     "1787": {
       "teamId": "40636623",
@@ -177,6 +184,13 @@
       "name": "Oluwaseyi",
       "lockedUntil": "2026-12-11T12:55:22+01:00"
     },
+    "2932": {
+      "teamId": "40636623",
+      "clause": 64000000,
+      "marketValue": 56162297,
+      "name": "Ángel Pérez",
+      "lockedUntil": "2026-12-28T12:55:06+01:00"
+    },
     "2934": {
       "teamId": "40640228",
       "clause": 16340100,
@@ -219,6 +233,13 @@
       "name": "Cabrera",
       "lockedUntil": "2026-12-24T15:49:50+01:00"
     },
+    "3069": {
+      "teamId": "40639639",
+      "clause": 11631731,
+      "marketValue": 11502059,
+      "name": "Blanco",
+      "lockedUntil": "2026-12-28T12:55:06+01:00"
+    },
     "3072": {
       "teamId": "40639639",
       "clause": 14500000,
@@ -226,12 +247,12 @@
       "name": "Larrubia",
       "lockedUntil": "2026-11-11T12:55:06+01:00"
     },
-    "3088": {
-      "teamId": "40636623",
-      "clause": 104786904,
-      "marketValue": 94328164,
-      "name": "Julián Alvarez",
-      "lockedUntil": "2026-12-23T13:15:56+01:00"
+    "3087": {
+      "teamId": "40639639",
+      "clause": 19346471,
+      "marketValue": 19346471,
+      "name": "Pepe",
+      "lockedUntil": "2026-12-28T12:55:06+01:00"
     },
     "3091": {
       "teamId": "40631220",
@@ -246,13 +267,6 @@
       "marketValue": 1309852,
       "name": "Q. Hartman",
       "lockedUntil": "2026-12-09T12:55:13+01:00"
-    },
-    "3102": {
-      "teamId": "40631220",
-      "clause": 103770000,
-      "marketValue": 96201632,
-      "name": "Vini Jr.",
-      "lockedUntil": "2026-12-14T13:48:31+01:00"
     },
     "3103": {
       "teamId": "40640228",
