@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-16T06:29:59.774Z",
+  "tomadaEn": "2026-12-16T17:54:41.981Z",
   "leagueId": "018592924",
   "jugadores": {
     "652": {
@@ -25,7 +25,7 @@
     },
     "927": {
       "teamId": "40640228",
-      "clause": 93170847,
+      "clause": 94770847,
       "marketValue": 89295567,
       "name": "Berenguer",
       "lockedUntil": "2026-12-13T13:03:03+01:00"
@@ -78,6 +78,13 @@
       "marketValue": 23758658,
       "name": "O. Sancet",
       "lockedUntil": "2026-12-10T12:55:17+01:00"
+    },
+    "2362": {
+      "teamId": "40640228",
+      "clause": 4457001,
+      "marketValue": 2758431,
+      "name": "M. Casadó",
+      "lockedUntil": "2026-12-30T12:55:17+01:00"
     },
     "2366": {
       "teamId": "40640228",
@@ -193,7 +200,7 @@
     },
     "2934": {
       "teamId": "40640228",
-      "clause": 16340100,
+      "clause": 22140100,
       "marketValue": 15181488,
       "name": "Freeman",
       "lockedUntil": "2026-12-16T12:55:11+01:00"
@@ -246,6 +253,13 @@
       "marketValue": 8000062,
       "name": "Larrubia",
       "lockedUntil": "2026-11-11T12:55:06+01:00"
+    },
+    "3086": {
+      "teamId": "40636623",
+      "clause": 82000000,
+      "marketValue": 72875181,
+      "name": "Moleiro",
+      "lockedUntil": "2026-12-30T12:55:16+01:00"
     },
     "3087": {
       "teamId": "40639639",
@@ -352,6 +366,13 @@
       "name": "Gordon",
       "lockedUntil": "2026-12-24T12:55:06+01:00"
     },
+    "3217": {
+      "teamId": "40640228",
+      "clause": 1000000,
+      "marketValue": 945927,
+      "name": "Sato",
+      "lockedUntil": "2026-12-30T12:55:17+01:00"
+    },
     "3232": {
       "teamId": "40640228",
       "clause": 1000000,
@@ -366,12 +387,12 @@
       "name": "Matteo Prati",
       "lockedUntil": "2026-12-18T12:55:32+01:00"
     },
-    "3238": {
+    "3236": {
       "teamId": "40640228",
-      "clause": 4177000,
-      "marketValue": 1976554,
-      "name": "M. Sarr",
-      "lockedUntil": "2026-12-07T12:55:22+01:00"
+      "clause": 1906287,
+      "marketValue": 1906283,
+      "name": "Arnau",
+      "lockedUntil": "2026-12-30T12:55:17+01:00"
     },
     "3239": {
       "teamId": "40640228",
@@ -412,9 +433,33 @@
     "40631220": 35154423,
     "40636623": 36104740,
     "40639639": 10000000,
-    "40640228": 73903530
+    "40640228": 77603530
   },
   "historial": [
+    {
+      "playerId": "927",
+      "playerName": "Berenguer",
+      "teamId": "40640228",
+      "clauseAnterior": 93170847,
+      "clauseActual": 94770847,
+      "subida": 1600000,
+      "coste": 800000,
+      "desde": "2026-12-16T06:29:59.774Z",
+      "hasta": "2026-12-16T17:54:41.981Z",
+      "fecha": "2026-12-16T17:54:41.981Z"
+    },
+    {
+      "playerId": "2934",
+      "playerName": "Freeman",
+      "teamId": "40640228",
+      "clauseAnterior": 16340100,
+      "clauseActual": 22140100,
+      "subida": 5800000,
+      "coste": 2900000,
+      "desde": "2026-12-16T06:29:59.774Z",
+      "hasta": "2026-12-16T17:54:41.981Z",
+      "fecha": "2026-12-16T17:54:41.981Z"
+    },
     {
       "playerId": "3103",
       "playerName": "Mbappé",
