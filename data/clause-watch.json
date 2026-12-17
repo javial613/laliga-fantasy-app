@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-17T05:41:51.141Z",
+  "tomadaEn": "2026-12-17T12:52:53.041Z",
   "leagueId": "018592924",
   "jugadores": {
     "652": {
@@ -71,6 +71,13 @@
       "marketValue": 24029713,
       "name": "Cucho",
       "lockedUntil": "2026-12-23T12:55:15+01:00"
+    },
+    "2315": {
+      "teamId": "40640228",
+      "clause": 17860544,
+      "marketValue": 17507968,
+      "name": "Paredes",
+      "lockedUntil": "2026-12-31T12:55:16+01:00"
     },
     "2318": {
       "teamId": "40636623",
@@ -170,6 +177,13 @@
       "name": "Joan García",
       "lockedUntil": "2026-12-25T12:55:12+01:00"
     },
+    "2666": {
+      "teamId": "40636623",
+      "clause": 1000000,
+      "marketValue": 703808,
+      "name": "P. Campos",
+      "lockedUntil": "2026-12-31T12:55:16+01:00"
+    },
     "2680": {
       "teamId": "40631220",
       "clause": 12500000,
@@ -178,11 +192,11 @@
       "lockedUntil": "2026-12-22T12:55:25+01:00"
     },
     "2753": {
-      "teamId": "40631220",
+      "teamId": "40639639",
       "clause": 14288724,
       "marketValue": 14288724,
       "name": "Suazo",
-      "lockedUntil": "2026-12-17T12:55:14+01:00"
+      "lockedUntil": "2026-12-31T13:37:37+01:00"
     },
     "2761": {
       "teamId": "40631220",
@@ -190,6 +204,13 @@
       "marketValue": 969956,
       "name": "Oluwaseyi",
       "lockedUntil": "2026-12-11T12:55:22+01:00"
+    },
+    "2776": {
+      "teamId": "40636623",
+      "clause": 1000000,
+      "marketValue": 811823,
+      "name": "A. Abqar",
+      "lockedUntil": "2026-12-31T12:55:16+01:00"
     },
     "2932": {
       "teamId": "40636623",
