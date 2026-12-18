@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-18T09:27:11.253Z",
+  "tomadaEn": "2026-12-18T16:12:07.406Z",
   "leagueId": "018592924",
   "jugadores": {
     "652": {
@@ -155,6 +155,13 @@
       "marketValue": 6938015,
       "name": "V. Chust",
       "lockedUntil": "2026-12-17T12:58:16+01:00"
+    },
+    "2617": {
+      "teamId": "40639639",
+      "clause": 3000000,
+      "marketValue": 1176754,
+      "name": "Sadiq",
+      "lockedUntil": "2027-01-01T12:55:29+01:00"
     },
     "2634": {
       "teamId": "40636623",
@@ -417,7 +424,7 @@
     },
     "3262": {
       "teamId": "40639639",
-      "clause": 26705690,
+      "clause": 32705690,
       "marketValue": 26705690,
       "name": "Félix Correia",
       "lockedUntil": "2026-12-19T14:58:28+01:00"
@@ -439,10 +446,22 @@
   "costes": {
     "40631220": 35215423,
     "40636623": 36104740,
-    "40639639": 10000000,
+    "40639639": 13000000,
     "40640228": 77603530
   },
   "historial": [
+    {
+      "playerId": "3262",
+      "playerName": "Félix Correia",
+      "teamId": "40639639",
+      "clauseAnterior": 26705690,
+      "clauseActual": 32705690,
+      "subida": 6000000,
+      "coste": 3000000,
+      "desde": "2026-12-18T09:27:11.253Z",
+      "hasta": "2026-12-18T16:12:07.406Z",
+      "fecha": "2026-12-18T16:12:07.406Z"
+    },
     {
       "playerId": "2761",
       "playerName": "Oluwaseyi",
