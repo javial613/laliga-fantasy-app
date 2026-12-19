@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-19T06:07:26.793Z",
+  "tomadaEn": "2026-12-19T13:09:11.112Z",
   "leagueId": "018592924",
   "jugadores": {
     "652": {
@@ -71,13 +71,6 @@
       "marketValue": 24363329,
       "name": "Cucho",
       "lockedUntil": "2026-12-23T12:55:15+01:00"
-    },
-    "2315": {
-      "teamId": "40640228",
-      "clause": 17860544,
-      "marketValue": 17353984,
-      "name": "Paredes",
-      "lockedUntil": "2026-12-31T12:55:16+01:00"
     },
     "2318": {
       "teamId": "40640228",
@@ -218,6 +211,13 @@
       "marketValue": 16008838,
       "name": "Freeman",
       "lockedUntil": "2026-12-16T12:55:11+01:00"
+    },
+    "2965": {
+      "teamId": "40639639",
+      "clause": 1639614,
+      "marketValue": 1639614,
+      "name": "M. Loureiro",
+      "lockedUntil": "2027-01-02T12:55:35+01:00"
     },
     "2977": {
       "teamId": "40639639",
@@ -373,6 +373,13 @@
       "name": "H. Rincón",
       "lockedUntil": "2026-12-16T12:55:11+01:00"
     },
+    "3209": {
+      "teamId": "40640228",
+      "clause": 61149000,
+      "marketValue": 50977060,
+      "name": "Adeyemi",
+      "lockedUntil": "2027-01-02T12:55:35+01:00"
+    },
     "3210": {
       "teamId": "40636623",
       "clause": 76394169,
@@ -407,13 +414,6 @@
       "marketValue": 1941603,
       "name": "Arnau",
       "lockedUntil": "2026-12-30T12:55:17+01:00"
-    },
-    "3239": {
-      "teamId": "40640228",
-      "clause": 1000000,
-      "marketValue": 740849,
-      "name": "Mayol",
-      "lockedUntil": "2026-12-24T20:59:07+01:00"
     },
     "3261": {
       "teamId": "40631220",
