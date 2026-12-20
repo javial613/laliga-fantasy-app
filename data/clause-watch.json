@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-20T18:16:24.501Z",
+  "tomadaEn": "2026-12-20T22:18:15.383Z",
   "leagueId": "018592924",
   "jugadores": {
     "652": {
@@ -219,33 +219,12 @@
       "name": "M. Loureiro",
       "lockedUntil": "2027-01-02T12:55:35+01:00"
     },
-    "2977": {
-      "teamId": "40639639",
-      "clause": 5000000,
-      "marketValue": 714538,
-      "name": "Riki",
-      "lockedUntil": "2026-11-06T13:04:46+01:00"
-    },
     "2991": {
       "teamId": "40631220",
       "clause": 1000000,
       "marketValue": 730758,
       "name": "D. Villares",
       "lockedUntil": "2026-11-27T12:55:20+01:00"
-    },
-    "3023": {
-      "teamId": "40639639",
-      "clause": 5319380,
-      "marketValue": 4331754,
-      "name": "Peio Canales",
-      "lockedUntil": "2026-12-18T12:55:32+01:00"
-    },
-    "3044": {
-      "teamId": "40639639",
-      "clause": 3539378,
-      "marketValue": 2298355,
-      "name": "Dotor",
-      "lockedUntil": "2026-12-17T12:55:14+01:00"
     },
     "3068": {
       "teamId": "40636623",
@@ -331,13 +310,6 @@
       "name": "Canales",
       "lockedUntil": "2026-12-25T12:55:12+01:00"
     },
-    "3130": {
-      "teamId": "40639639",
-      "clause": 24000000,
-      "marketValue": 12820057,
-      "name": "Gulácsi",
-      "lockedUntil": "2026-12-25T20:24:59+01:00"
-    },
     "3139": {
       "teamId": "40636623",
       "clause": 1000000,
@@ -407,13 +379,6 @@
       "marketValue": 718932,
       "name": "Van Oevelen",
       "lockedUntil": "2026-12-24T20:59:04+01:00"
-    },
-    "3234": {
-      "teamId": "40639639",
-      "clause": 1000000,
-      "marketValue": 797734,
-      "name": "Matteo Prati",
-      "lockedUntil": "2026-12-18T12:55:32+01:00"
     },
     "3236": {
       "teamId": "40640228",
