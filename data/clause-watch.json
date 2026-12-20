@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-20T06:12:00.879Z",
+  "tomadaEn": "2026-12-20T13:13:21.412Z",
   "leagueId": "018592924",
   "jugadores": {
     "652": {
@@ -23,6 +23,13 @@
       "name": "Torró",
       "lockedUntil": "2026-12-24T12:55:06+01:00"
     },
+    "886": {
+      "teamId": "40640228",
+      "clause": 25200000,
+      "marketValue": 25045808,
+      "name": "De Frutos",
+      "lockedUntil": "2027-01-03T12:55:09+01:00"
+    },
     "927": {
       "teamId": "40640228",
       "clause": 99070847,
@@ -30,9 +37,16 @@
       "name": "Berenguer",
       "lockedUntil": "2026-12-13T13:03:03+01:00"
     },
+    "1029": {
+      "teamId": "40640228",
+      "clause": 8850000,
+      "marketValue": 8754495,
+      "name": "Álvaro García",
+      "lockedUntil": "2027-01-03T12:55:09+01:00"
+    },
     "1147": {
       "teamId": "40631220",
-      "clause": 32761996,
+      "clause": 39761996,
       "marketValue": 32761996,
       "name": "Juan Iglesias",
       "lockedUntil": "2026-12-20T12:55:13+01:00"
@@ -113,13 +127,6 @@
       "marketValue": 66646765,
       "name": "Kike Salas",
       "lockedUntil": "2026-12-24T13:26:08+01:00"
-    },
-    "2562": {
-      "teamId": "40631220",
-      "clause": 38400000,
-      "marketValue": 35319103,
-      "name": "Marc Pubill",
-      "lockedUntil": "2026-12-26T12:55:08+01:00"
     },
     "2565": {
       "teamId": "40631220",
@@ -338,6 +345,13 @@
       "name": "Pedro Felipe",
       "lockedUntil": "2026-12-24T12:55:06+01:00"
     },
+    "3145": {
+      "teamId": "40640228",
+      "clause": 2567000,
+      "marketValue": 2492853,
+      "name": "Robbie Ure",
+      "lockedUntil": "2027-01-03T12:55:09+01:00"
+    },
     "3155": {
       "teamId": "40640228",
       "clause": 120646601,
@@ -437,12 +451,24 @@
     "40640228": "Yaguettou"
   },
   "costes": {
-    "40631220": 35215423,
+    "40631220": 38715423,
     "40636623": 36104740,
     "40639639": 13000000,
     "40640228": 79753530
   },
   "historial": [
+    {
+      "playerId": "1147",
+      "playerName": "Juan Iglesias",
+      "teamId": "40631220",
+      "clauseAnterior": 32761996,
+      "clauseActual": 39761996,
+      "subida": 7000000,
+      "coste": 3500000,
+      "desde": "2026-12-20T06:12:00.879Z",
+      "hasta": "2026-12-20T13:13:21.412Z",
+      "fecha": "2026-12-20T13:13:21.412Z"
+    },
     {
       "playerId": "927",
       "playerName": "Berenguer",
