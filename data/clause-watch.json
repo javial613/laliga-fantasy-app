@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-22T08:46:07.900Z",
+  "tomadaEn": "2026-12-22T16:40:14.696Z",
   "leagueId": "018592924",
   "jugadores": {
     "652": {
@@ -30,13 +30,6 @@
       "name": "De Frutos",
       "lockedUntil": "2027-01-03T12:55:09+01:00"
     },
-    "927": {
-      "teamId": "40640228",
-      "clause": 99070847,
-      "marketValue": 97126263,
-      "name": "Berenguer",
-      "lockedUntil": "2026-12-13T13:03:03+01:00"
-    },
     "1029": {
       "teamId": "40640228",
       "clause": 8919917,
@@ -46,7 +39,7 @@
     },
     "1147": {
       "teamId": "40631220",
-      "clause": 39761996,
+      "clause": 40161996,
       "marketValue": 34584563,
       "name": "Juan Iglesias",
       "lockedUntil": "2026-12-20T12:55:13+01:00"
@@ -128,13 +121,6 @@
       "name": "A. Fortuño",
       "lockedUntil": "2026-12-31T14:39:28+01:00"
     },
-    "2588": {
-      "teamId": "40640228",
-      "clause": 5020293,
-      "marketValue": 5020293,
-      "name": "Danjuma",
-      "lockedUntil": "2026-12-27T15:38:25+01:00"
-    },
     "2596": {
       "teamId": "40639639",
       "clause": 10603727,
@@ -164,11 +150,11 @@
       "lockedUntil": "2026-12-31T12:55:16+01:00"
     },
     "2680": {
-      "teamId": "40631220",
+      "teamId": "40636623",
       "clause": 16106017,
       "marketValue": 13499506,
       "name": "A. Castrín",
-      "lockedUntil": "2026-12-22T12:55:25+01:00"
+      "lockedUntil": "2027-01-05T13:05:21+01:00"
     },
     "2753": {
       "teamId": "40639639",
@@ -289,6 +275,13 @@
       "name": "Mbappé",
       "lockedUntil": "2026-12-08T12:55:17+01:00"
     },
+    "3107": {
+      "teamId": "40636623",
+      "clause": 45300000,
+      "marketValue": 39650908,
+      "name": "Konaté",
+      "lockedUntil": "2027-01-05T12:55:17+01:00"
+    },
     "3109": {
       "teamId": "40631220",
       "clause": 25162057,
@@ -402,12 +395,24 @@
     "40640228": "Yaguettou"
   },
   "costes": {
-    "40631220": 40215423,
+    "40631220": 40415423,
     "40636623": 36104740,
     "40639639": 13000000,
     "40640228": 79753530
   },
   "historial": [
+    {
+      "playerId": "1147",
+      "playerName": "Juan Iglesias",
+      "teamId": "40631220",
+      "clauseAnterior": 39761996,
+      "clauseActual": 40161996,
+      "subida": 400000,
+      "coste": 200000,
+      "desde": "2026-12-22T08:46:07.900Z",
+      "hasta": "2026-12-22T16:40:14.696Z",
+      "fecha": "2026-12-22T16:40:14.696Z"
+    },
     {
       "playerId": "2680",
       "playerName": "A. Castrín",
