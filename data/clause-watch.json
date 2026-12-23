@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-23T09:50:35.289Z",
+  "tomadaEn": "2026-12-23T17:12:16.938Z",
   "leagueId": "018592924",
   "jugadores": {
     "652": {
@@ -28,13 +28,6 @@
       "clause": 25777518,
       "marketValue": 25777518,
       "name": "De Frutos",
-      "lockedUntil": "2027-01-03T12:55:09+01:00"
-    },
-    "1029": {
-      "teamId": "40640228",
-      "clause": 9028268,
-      "marketValue": 9028268,
-      "name": "Álvaro García",
       "lockedUntil": "2027-01-03T12:55:09+01:00"
     },
     "1147": {
@@ -127,6 +120,13 @@
       "marketValue": 6598564,
       "name": "V. Chust",
       "lockedUntil": "2026-12-17T12:58:16+01:00"
+    },
+    "2614": {
+      "teamId": "40640228",
+      "clause": 14250000,
+      "marketValue": 10809639,
+      "name": "C. Romero",
+      "lockedUntil": "2027-01-06T12:55:22+01:00"
     },
     "2617": {
       "teamId": "40639639",
@@ -270,7 +270,7 @@
     },
     "3103": {
       "teamId": "40640228",
-      "clause": 230870500,
+      "clause": 240070500,
       "marketValue": 180806516,
       "name": "Mbappé",
       "lockedUntil": "2026-12-08T12:55:17+01:00"
@@ -291,7 +291,7 @@
     },
     "3117": {
       "teamId": "40640228",
-      "clause": 7356000,
+      "clause": 10756000,
       "marketValue": 5889760,
       "name": "Vargas",
       "lockedUntil": "2026-12-23T12:55:15+01:00"
@@ -309,13 +309,6 @@
       "marketValue": 722876,
       "name": "Pedro Felipe",
       "lockedUntil": "2026-12-24T12:55:06+01:00"
-    },
-    "3145": {
-      "teamId": "40640228",
-      "clause": 2567000,
-      "marketValue": 2445024,
-      "name": "Robbie Ure",
-      "lockedUntil": "2027-01-03T12:55:09+01:00"
     },
     "3155": {
       "teamId": "40640228",
@@ -398,9 +391,33 @@
     "40631220": 44415423,
     "40636623": 36104740,
     "40639639": 13000000,
-    "40640228": 79753530
+    "40640228": 86053530
   },
   "historial": [
+    {
+      "playerId": "3103",
+      "playerName": "Mbappé",
+      "teamId": "40640228",
+      "clauseAnterior": 230870500,
+      "clauseActual": 240070500,
+      "subida": 9200000,
+      "coste": 4600000,
+      "desde": "2026-12-23T09:50:35.289Z",
+      "hasta": "2026-12-23T17:12:16.938Z",
+      "fecha": "2026-12-23T17:12:16.938Z"
+    },
+    {
+      "playerId": "3117",
+      "playerName": "Vargas",
+      "teamId": "40640228",
+      "clauseAnterior": 7356000,
+      "clauseActual": 10756000,
+      "subida": 3400000,
+      "coste": 1700000,
+      "desde": "2026-12-23T09:50:35.289Z",
+      "hasta": "2026-12-23T17:12:16.938Z",
+      "fecha": "2026-12-23T17:12:16.938Z"
+    },
     {
       "playerId": "1147",
       "playerName": "Juan Iglesias",
