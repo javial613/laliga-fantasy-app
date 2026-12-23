@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-23T02:13:37.724Z",
+  "tomadaEn": "2026-12-23T09:50:35.289Z",
   "leagueId": "018592924",
   "jugadores": {
     "652": {
@@ -39,7 +39,7 @@
     },
     "1147": {
       "teamId": "40631220",
-      "clause": 40161996,
+      "clause": 42161996,
       "marketValue": 35501507,
       "name": "Juan Iglesias",
       "lockedUntil": "2026-12-20T12:55:13+01:00"
@@ -382,7 +382,7 @@
     },
     "3265": {
       "teamId": "40631220",
-      "clause": 54885787,
+      "clause": 60885787,
       "marketValue": 54885787,
       "name": "Fofana",
       "lockedUntil": "2026-12-23T12:55:36+01:00"
@@ -395,12 +395,36 @@
     "40640228": "Yaguettou"
   },
   "costes": {
-    "40631220": 40415423,
+    "40631220": 44415423,
     "40636623": 36104740,
     "40639639": 13000000,
     "40640228": 79753530
   },
   "historial": [
+    {
+      "playerId": "1147",
+      "playerName": "Juan Iglesias",
+      "teamId": "40631220",
+      "clauseAnterior": 40161996,
+      "clauseActual": 42161996,
+      "subida": 2000000,
+      "coste": 1000000,
+      "desde": "2026-12-23T02:13:37.724Z",
+      "hasta": "2026-12-23T09:50:35.289Z",
+      "fecha": "2026-12-23T09:50:35.289Z"
+    },
+    {
+      "playerId": "3265",
+      "playerName": "Fofana",
+      "teamId": "40631220",
+      "clauseAnterior": 54885787,
+      "clauseActual": 60885787,
+      "subida": 6000000,
+      "coste": 3000000,
+      "desde": "2026-12-23T02:13:37.724Z",
+      "hasta": "2026-12-23T09:50:35.289Z",
+      "fecha": "2026-12-23T09:50:35.289Z"
+    },
     {
       "playerId": "1147",
       "playerName": "Juan Iglesias",
