@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-24T11:23:27.222Z",
+  "tomadaEn": "2026-12-24T18:40:27.792Z",
   "leagueId": "018592924",
   "jugadores": {
     "652": {
@@ -52,11 +52,11 @@
       "lockedUntil": "2026-11-19T12:55:06+01:00"
     },
     "2217": {
-      "teamId": "40636623",
+      "teamId": "40631220",
       "clause": 24000000,
       "marketValue": 23862242,
       "name": "Cucho",
-      "lockedUntil": "2026-12-23T12:55:15+01:00"
+      "lockedUntil": "2027-01-07T17:22:45+01:00"
     },
     "2318": {
       "teamId": "40640228",
@@ -78,6 +78,13 @@
       "marketValue": 769107,
       "name": "Diego Rico",
       "lockedUntil": "2026-12-25T12:55:12+01:00"
+    },
+    "2382": {
+      "teamId": "40640228",
+      "clause": 7359000,
+      "marketValue": 6438522,
+      "name": "Isi",
+      "lockedUntil": "2027-01-07T12:55:23+01:00"
     },
     "2403": {
       "teamId": "40631220",
@@ -101,11 +108,11 @@
       "lockedUntil": "2026-12-27T12:55:15+01:00"
     },
     "2479": {
-      "teamId": "40639639",
+      "teamId": "40631220",
       "clause": 72653002,
       "marketValue": 72653002,
       "name": "Kike Salas",
-      "lockedUntil": "2026-12-24T13:26:08+01:00"
+      "lockedUntil": "2027-01-07T17:23:27+01:00"
     },
     "2565": {
       "teamId": "40631220",
@@ -212,13 +219,6 @@
       "name": "D. Villares",
       "lockedUntil": "2026-11-27T12:55:20+01:00"
     },
-    "3068": {
-      "teamId": "40636623",
-      "clause": 32666922,
-      "marketValue": 26343923,
-      "name": "Cabrera",
-      "lockedUntil": "2026-12-24T15:49:50+01:00"
-    },
     "3069": {
       "teamId": "40639639",
       "clause": 11631731,
@@ -275,26 +275,12 @@
       "name": "Konaté",
       "lockedUntil": "2027-01-05T12:55:17+01:00"
     },
-    "3109": {
-      "teamId": "40631220",
-      "clause": 25162057,
-      "marketValue": 13475651,
-      "name": "Leo Román",
-      "lockedUntil": "2026-12-24T20:59:29+01:00"
-    },
     "3117": {
       "teamId": "40640228",
       "clause": 10756000,
       "marketValue": 6094460,
       "name": "Vargas",
       "lockedUntil": "2026-12-23T12:55:15+01:00"
-    },
-    "3125": {
-      "teamId": "40636623",
-      "clause": 17500000,
-      "marketValue": 16563592,
-      "name": "Canales",
-      "lockedUntil": "2026-12-25T12:55:12+01:00"
     },
     "3139": {
       "teamId": "40636623",
@@ -339,11 +325,11 @@
       "lockedUntil": "2027-01-02T12:55:35+01:00"
     },
     "3210": {
-      "teamId": "40636623",
+      "teamId": "40631220",
       "clause": 80472166,
       "marketValue": 80472166,
       "name": "Gordon",
-      "lockedUntil": "2026-12-24T12:55:06+01:00"
+      "lockedUntil": "2027-01-07T17:22:35+01:00"
     },
     "3232": {
       "teamId": "40640228",
@@ -360,18 +346,18 @@
       "lockedUntil": "2026-12-11T12:55:22+01:00"
     },
     "3262": {
-      "teamId": "40639639",
+      "teamId": "40636623",
       "clause": 32705690,
       "marketValue": 28505460,
       "name": "Félix Correia",
-      "lockedUntil": "2026-12-19T14:58:28+01:00"
+      "lockedUntil": "2027-01-07T18:46:33+01:00"
     },
     "3265": {
-      "teamId": "40631220",
+      "teamId": "40636623",
       "clause": 60885787,
       "marketValue": 55785833,
       "name": "Fofana",
-      "lockedUntil": "2026-12-23T12:55:36+01:00"
+      "lockedUntil": "2027-01-07T18:42:14+01:00"
     }
   },
   "managers": {
