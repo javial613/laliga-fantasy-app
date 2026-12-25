@@ -1,382 +1,382 @@
 {
-  "tomadaEn": "2026-12-25T19:46:06.547Z",
+  "tomadaEn": "2026-12-25T23:53:55.529Z",
   "leagueId": "018592924",
   "jugadores": {
     "652": {
       "teamId": "40631220",
       "clause": 24434212,
-      "marketValue": 20854803,
+      "marketValue": 20588878,
       "name": "Rubén García",
       "lockedUntil": "2026-12-07T13:26:19+01:00"
     },
     "856": {
       "teamId": "40631220",
       "clause": 2000000,
-      "marketValue": 1287628,
+      "marketValue": 1293394,
       "name": "Guridi",
       "lockedUntil": "2026-12-16T12:55:11+01:00"
     },
     "873": {
       "teamId": "40636623",
       "clause": 1000000,
-      "marketValue": 733528,
+      "marketValue": 736831,
       "name": "Torró",
       "lockedUntil": "2026-12-24T12:55:06+01:00"
     },
     "886": {
       "teamId": "40640228",
-      "clause": 26265090,
-      "marketValue": 26265090,
+      "clause": 26408379,
+      "marketValue": 26408379,
       "name": "De Frutos",
       "lockedUntil": "2027-01-03T12:55:09+01:00"
     },
     "1147": {
       "teamId": "40631220",
       "clause": 42161996,
-      "marketValue": 37169273,
+      "marketValue": 37950091,
       "name": "Juan Iglesias",
       "lockedUntil": "2026-12-20T12:55:13+01:00"
     },
     "1300": {
       "teamId": "40636623",
-      "clause": 12663673,
-      "marketValue": 12663673,
+      "clause": 12919798,
+      "marketValue": 12919798,
       "name": "Camavinga",
       "lockedUntil": "2026-12-28T12:55:06+01:00"
     },
     "1614": {
       "teamId": "40631220",
       "clause": 1900000,
-      "marketValue": 1476398,
+      "marketValue": 1487346,
       "name": "Cardona",
       "lockedUntil": "2027-01-08T12:55:27+01:00"
     },
     "1787": {
       "teamId": "40636623",
       "clause": 1000000,
-      "marketValue": 719615,
+      "marketValue": 723475,
       "name": "Prados",
       "lockedUntil": "2026-11-19T12:55:06+01:00"
     },
     "1930": {
       "teamId": "40636623",
       "clause": 34000000,
-      "marketValue": 31497804,
+      "marketValue": 31954273,
       "name": "El Hilali",
       "lockedUntil": "2027-01-08T12:55:26+01:00"
     },
     "2217": {
       "teamId": "40631220",
       "clause": 24000000,
-      "marketValue": 23558117,
+      "marketValue": 23319553,
       "name": "Cucho",
       "lockedUntil": "2027-01-07T17:22:45+01:00"
     },
     "2318": {
       "teamId": "40640228",
       "clause": 27158201,
-      "marketValue": 25311892,
+      "marketValue": 25803441,
       "name": "O. Sancet",
       "lockedUntil": "2026-12-31T16:17:03+01:00"
     },
     "2355": {
       "teamId": "40636623",
       "clause": 24500000,
-      "marketValue": 18339201,
+      "marketValue": 18873794,
       "name": "Kounde",
       "lockedUntil": "2027-01-08T12:55:26+01:00"
     },
     "2362": {
       "teamId": "40640228",
       "clause": 4457001,
-      "marketValue": 2745891,
+      "marketValue": 2713669,
       "name": "M. Casadó",
       "lockedUntil": "2026-12-30T12:55:17+01:00"
     },
     "2366": {
       "teamId": "40640228",
       "clause": 1000000,
-      "marketValue": 769663,
+      "marketValue": 771521,
       "name": "Diego Rico",
       "lockedUntil": "2026-12-25T12:55:12+01:00"
     },
     "2382": {
       "teamId": "40640228",
       "clause": 7359000,
-      "marketValue": 6477004,
+      "marketValue": 6518092,
       "name": "Isi",
       "lockedUntil": "2027-01-07T12:55:23+01:00"
     },
     "2403": {
       "teamId": "40631220",
-      "clause": 1710692,
-      "marketValue": 1710692,
+      "clause": 1700000,
+      "marketValue": 1693301,
       "name": "Copete",
       "lockedUntil": "2026-12-23T12:55:15+01:00"
     },
     "2469": {
       "teamId": "40631220",
       "clause": 7200000,
-      "marketValue": 1998933,
+      "marketValue": 2024565,
       "name": "Costa",
       "lockedUntil": "2026-12-31T14:27:54+01:00"
     },
     "2473": {
       "teamId": "40640228",
-      "clause": 26063679,
-      "marketValue": 26063679,
+      "clause": 26298962,
+      "marketValue": 26298962,
       "name": "Gueye",
       "lockedUntil": "2026-12-27T12:55:15+01:00"
     },
     "2479": {
       "teamId": "40631220",
-      "clause": 74031210,
-      "marketValue": 74031210,
+      "clause": 75203820,
+      "marketValue": 75203820,
       "name": "Kike Salas",
       "lockedUntil": "2027-01-07T17:23:27+01:00"
     },
     "2565": {
       "teamId": "40631220",
       "clause": 13057000,
-      "marketValue": 8469698,
+      "marketValue": 8489692,
       "name": "A. Fortuño",
       "lockedUntil": "2026-12-31T14:39:28+01:00"
     },
     "2596": {
       "teamId": "40639639",
       "clause": 10603727,
-      "marketValue": 6449714,
+      "marketValue": 6374647,
       "name": "V. Chust",
       "lockedUntil": "2026-12-17T12:58:16+01:00"
     },
     "2614": {
       "teamId": "40640228",
       "clause": 14250000,
-      "marketValue": 11326008,
+      "marketValue": 11572904,
       "name": "C. Romero",
       "lockedUntil": "2027-01-06T12:55:22+01:00"
     },
     "2617": {
       "teamId": "40639639",
       "clause": 3000000,
-      "marketValue": 1139349,
+      "marketValue": 1126850,
       "name": "Sadiq",
       "lockedUntil": "2027-01-01T12:55:29+01:00"
     },
     "2634": {
       "teamId": "40636623",
       "clause": 68500000,
-      "marketValue": 52605931,
+      "marketValue": 52020094,
       "name": "Joan García",
       "lockedUntil": "2026-12-25T12:55:12+01:00"
     },
     "2666": {
       "teamId": "40636623",
       "clause": 1000000,
-      "marketValue": 717643,
+      "marketValue": 721582,
       "name": "P. Campos",
       "lockedUntil": "2026-12-31T12:55:16+01:00"
     },
     "2680": {
       "teamId": "40636623",
       "clause": 16106017,
-      "marketValue": 14446227,
+      "marketValue": 14678906,
       "name": "A. Castrín",
       "lockedUntil": "2027-01-05T13:05:21+01:00"
     },
     "2753": {
       "teamId": "40639639",
-      "clause": 16364455,
-      "marketValue": 16364455,
+      "clause": 16566021,
+      "marketValue": 16566021,
       "name": "Suazo",
       "lockedUntil": "2026-12-31T13:37:37+01:00"
     },
     "2761": {
       "teamId": "40631220",
       "clause": 2922000,
-      "marketValue": 931413,
+      "marketValue": 926801,
       "name": "Oluwaseyi",
       "lockedUntil": "2026-12-11T12:55:22+01:00"
     },
     "2771": {
       "teamId": "40640228",
       "clause": 81150000,
-      "marketValue": 70947798,
+      "marketValue": 72530714,
       "name": "Mikautadze",
       "lockedUntil": "2027-01-04T12:55:16+01:00"
     },
     "2776": {
       "teamId": "40636623",
       "clause": 1000000,
-      "marketValue": 795564,
+      "marketValue": 796386,
       "name": "A. Abqar",
       "lockedUntil": "2026-12-31T12:55:16+01:00"
     },
     "2932": {
       "teamId": "40636623",
-      "clause": 72043353,
-      "marketValue": 72043353,
+      "clause": 73523140,
+      "marketValue": 73523140,
       "name": "Ángel Pérez",
       "lockedUntil": "2026-12-28T12:55:06+01:00"
     },
     "2934": {
       "teamId": "40640228",
       "clause": 22140100,
-      "marketValue": 16833482,
+      "marketValue": 16877989,
       "name": "Freeman",
       "lockedUntil": "2026-12-16T12:55:11+01:00"
     },
     "2965": {
       "teamId": "40639639",
       "clause": 1639614,
-      "marketValue": 1562293,
+      "marketValue": 1546976,
       "name": "M. Loureiro",
       "lockedUntil": "2027-01-02T12:55:35+01:00"
     },
     "2991": {
       "teamId": "40631220",
       "clause": 1000000,
-      "marketValue": 735659,
+      "marketValue": 738877,
       "name": "D. Villares",
       "lockedUntil": "2026-11-27T12:55:20+01:00"
     },
     "3069": {
       "teamId": "40639639",
       "clause": 11631731,
-      "marketValue": 10528088,
+      "marketValue": 10431567,
       "name": "Blanco",
       "lockedUntil": "2026-12-28T12:55:06+01:00"
     },
     "3072": {
       "teamId": "40639639",
       "clause": 14500000,
-      "marketValue": 6792171,
+      "marketValue": 6677600,
       "name": "Larrubia",
       "lockedUntil": "2026-11-11T12:55:06+01:00"
     },
     "3086": {
       "teamId": "40636623",
       "clause": 82000000,
-      "marketValue": 80008308,
+      "marketValue": 79470129,
       "name": "Moleiro",
       "lockedUntil": "2026-12-30T12:55:16+01:00"
     },
     "3087": {
       "teamId": "40639639",
-      "clause": 24458757,
-      "marketValue": 24458757,
+      "clause": 24944465,
+      "marketValue": 24944465,
       "name": "Pepe",
       "lockedUntil": "2026-12-28T12:55:06+01:00"
     },
     "3091": {
       "teamId": "40631220",
       "clause": 64768881,
-      "marketValue": 57085105,
+      "marketValue": 56600623,
       "name": "Oyarzabal",
       "lockedUntil": "2026-12-03T12:55:16+01:00"
     },
     "3098": {
       "teamId": "40636623",
       "clause": 3200000,
-      "marketValue": 1405839,
+      "marketValue": 1407846,
       "name": "Q. Hartman",
       "lockedUntil": "2026-12-09T12:55:13+01:00"
     },
     "3103": {
       "teamId": "40640228",
       "clause": 240070500,
-      "marketValue": 180420158,
+      "marketValue": 180068204,
       "name": "Mbappé",
       "lockedUntil": "2026-12-08T12:55:17+01:00"
     },
     "3107": {
       "teamId": "40636623",
       "clause": 45300000,
-      "marketValue": 41818852,
+      "marketValue": 42636779,
       "name": "Konaté",
       "lockedUntil": "2027-01-05T12:55:17+01:00"
     },
     "3117": {
       "teamId": "40640228",
       "clause": 10756000,
-      "marketValue": 6298914,
+      "marketValue": 6462495,
       "name": "Vargas",
       "lockedUntil": "2026-12-23T12:55:15+01:00"
     },
     "3139": {
       "teamId": "40636623",
       "clause": 1000000,
-      "marketValue": 726187,
+      "marketValue": 729784,
       "name": "Pedro Felipe",
       "lockedUntil": "2026-12-24T12:55:06+01:00"
     },
     "3155": {
       "teamId": "40640228",
-      "clause": 123982991,
-      "marketValue": 123982991,
+      "clause": 124385432,
+      "marketValue": 124385432,
       "name": "Grimaldo",
       "lockedUntil": "2026-12-26T12:55:08+01:00"
     },
     "3166": {
       "teamId": "40631220",
       "clause": 1000000,
-      "marketValue": 716254,
+      "marketValue": 720248,
       "name": "Manel Usedo",
       "lockedUntil": "2026-11-06T12:55:12+01:00"
     },
     "3169": {
       "teamId": "40631220",
       "clause": 1000000,
-      "marketValue": 716805,
+      "marketValue": 720777,
       "name": "Bauza",
       "lockedUntil": "2026-12-17T12:55:14+01:00"
     },
     "3184": {
       "teamId": "40639639",
       "clause": 3500000,
-      "marketValue": 2209448,
+      "marketValue": 2176334,
       "name": "H. Rincón",
       "lockedUntil": "2026-12-16T12:55:11+01:00"
     },
     "3209": {
       "teamId": "40640228",
       "clause": 61149000,
-      "marketValue": 57705085,
+      "marketValue": 58680133,
       "name": "Adeyemi",
       "lockedUntil": "2027-01-02T12:55:35+01:00"
     },
     "3210": {
       "teamId": "40631220",
-      "clause": 81437840,
-      "marketValue": 81437840,
+      "clause": 82495097,
+      "marketValue": 82495097,
       "name": "Gordon",
       "lockedUntil": "2027-01-07T17:22:35+01:00"
     },
     "3232": {
       "teamId": "40640228",
       "clause": 1000000,
-      "marketValue": 726017,
+      "marketValue": 729621,
       "name": "Van Oevelen",
       "lockedUntil": "2026-12-24T20:59:04+01:00"
     },
     "3261": {
       "teamId": "40631220",
       "clause": 4500001,
-      "marketValue": 1080532,
+      "marketValue": 1069955,
       "name": "Belocian",
       "lockedUntil": "2026-12-11T12:55:22+01:00"
     },
     "3262": {
       "teamId": "40636623",
       "clause": 32705690,
-      "marketValue": 28717330,
+      "marketValue": 28883886,
       "name": "Félix Correia",
       "lockedUntil": "2027-01-07T18:46:33+01:00"
     },
     "3265": {
       "teamId": "40636623",
       "clause": 60885787,
-      "marketValue": 56631764,
+      "marketValue": 57426257,
       "name": "Fofana",
       "lockedUntil": "2027-01-07T18:42:14+01:00"
     }
