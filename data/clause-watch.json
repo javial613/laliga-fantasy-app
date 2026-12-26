@@ -1,5 +1,5 @@
 {
-  "tomadaEn": "2026-12-26T05:42:41.665Z",
+  "tomadaEn": "2026-12-26T12:52:18.208Z",
   "leagueId": "018592924",
   "jugadores": {
     "652": {
@@ -32,7 +32,7 @@
     },
     "1147": {
       "teamId": "40631220",
-      "clause": 42161996,
+      "clause": 42961996,
       "marketValue": 37950091,
       "name": "Juan Iglesias",
       "lockedUntil": "2026-12-20T12:55:13+01:00"
@@ -78,6 +78,13 @@
       "marketValue": 25803441,
       "name": "O. Sancet",
       "lockedUntil": "2026-12-31T16:17:03+01:00"
+    },
+    "2336": {
+      "teamId": "40640228",
+      "clause": 1000000,
+      "marketValue": 735872,
+      "name": "Herrando",
+      "lockedUntil": "2027-01-09T12:55:08+01:00"
     },
     "2355": {
       "teamId": "40636623",
@@ -310,13 +317,6 @@
       "name": "Pedro Felipe",
       "lockedUntil": "2026-12-24T12:55:06+01:00"
     },
-    "3155": {
-      "teamId": "40640228",
-      "clause": 124385432,
-      "marketValue": 124385432,
-      "name": "Grimaldo",
-      "lockedUntil": "2026-12-26T12:55:08+01:00"
-    },
     "3166": {
       "teamId": "40631220",
       "clause": 1000000,
@@ -379,6 +379,13 @@
       "marketValue": 57426257,
       "name": "Fofana",
       "lockedUntil": "2027-01-07T18:42:14+01:00"
+    },
+    "3267": {
+      "teamId": "40640228",
+      "clause": 3850000,
+      "marketValue": 3737099,
+      "name": "Emil Audero",
+      "lockedUntil": "2027-01-09T12:55:08+01:00"
     }
   },
   "managers": {
@@ -388,12 +395,24 @@
     "40640228": "Yaguettou"
   },
   "costes": {
-    "40631220": 44415423,
+    "40631220": 44815423,
     "40636623": 36104740,
     "40639639": 13000000,
     "40640228": 86053530
   },
   "historial": [
+    {
+      "playerId": "1147",
+      "playerName": "Juan Iglesias",
+      "teamId": "40631220",
+      "clauseAnterior": 42161996,
+      "clauseActual": 42961996,
+      "subida": 800000,
+      "coste": 400000,
+      "desde": "2026-12-26T05:42:41.665Z",
+      "hasta": "2026-12-26T12:52:18.208Z",
+      "fecha": "2026-12-26T12:52:18.208Z"
+    },
     {
       "playerId": "3103",
       "playerName": "Mbappé",
